@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-16T11:15:08Z",
-  "total": 109,
+  "updated": "2026-11-23T12:34:57Z",
+  "total": 110,
   "countries": [
     {
       "code": "US",
@@ -26,6 +26,11 @@
       "code": "MD",
       "name": "Republic of Moldova",
       "count": 2
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "count": 1
     },
     {
       "code": "DE",
