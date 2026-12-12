@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T18:06:18Z",
-  "total": 116,
+  "updated": "2026-12-12T18:07:57Z",
+  "total": 117,
   "countries": [
     {
       "code": "US",
       "name": "United States",
-      "count": 53
+      "count": 54
     },
     {
       "code": "AU",
