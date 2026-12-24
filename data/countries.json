@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T09:56:22Z",
-  "total": 120,
+  "updated": "2026-12-24T10:18:57Z",
+  "total": 123,
   "countries": [
     {
       "code": "US",
@@ -25,6 +25,11 @@
     {
       "code": "MD",
       "name": "Republic of Moldova",
+      "count": 2
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
       "count": 2
     },
     {
@@ -68,6 +73,11 @@
       "count": 1
     },
     {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "count": 1
+    },
+    {
       "code": "MX",
       "name": "Mexico",
       "count": 1
@@ -78,8 +88,8 @@
       "count": 1
     },
     {
-      "code": "RU",
-      "name": "Russia",
+      "code": "TR",
+      "name": "Turkey",
       "count": 1
     }
   ]
